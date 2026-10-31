@@ -2,7 +2,7 @@ Reimplementation (PPC): In Progress (2027-10-31) 92% competed.
 
 <img width="399" height="301" alt="image" src="https://github.com/user-attachments/assets/b2df42f4-ab74-4332-94e7-1c9ae9ddf988" />
 
-This screenshot is a test app WindowServerTester that runs a modified WindowServer that runs in RAM. This tool is being used to test future features (like transparent windows). These windows demonstrate transparent compositing of windows. 
+This screenshot is a test app WindowServerTester that runs a modified WindowServer that runs in RAM. This tool is being used to test future features (like transparent windows). The fake windows you see rendered in the window demonstrate transparent compositing of windows. The next step is to build a version of AppKit and our AppKitTester that send all drawing to WindowServerNew and have it appear in that embedded WindowServer view. 
 
 # Dependencies
 
