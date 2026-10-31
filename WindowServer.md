@@ -1,4 +1,4 @@
-Reimplementation (PPC): In Progress (2027-10-31)
+Reimplementation (PPC): In Progress (2027-10-31) 92% competed.
 
 <img width="399" height="301" alt="image" src="https://github.com/user-attachments/assets/b2df42f4-ab74-4332-94e7-1c9ae9ddf988" />
 
