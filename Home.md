@@ -1,4 +1,4 @@
-Welcome to the RhapsodyFrameworks1999 wiki!
+#OpenNextFrameworks Project
 
 This project intends to build a fully ABI compatible (PPC and Intel) version of several system frameworks and services for Rhapsody OS (last intel release) and Mac OS X Server 1.2v3 (PPC). This is intended to be used for the RhapsodiOS project. 
 
