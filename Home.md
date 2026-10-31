@@ -1,3 +1,8 @@
+
+<center><img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/9f74efff-bbff-40c9-8e0a-7b5cd1cf09d4" /></center>
+
+
+
 # OpenNextFrameworks Project
 
 This project intends to build a fully ABI compatible (PPC and Intel) version of several system frameworks and services for Rhapsody OS (last intel release) and Mac OS X Server 1.2v3 (PPC). This is intended to be used for the RhapsodiOS project. 
