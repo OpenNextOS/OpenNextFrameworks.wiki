@@ -2,6 +2,20 @@
 
 Reimplementation (PPC): In Progress (2027-10-31)
 
+# Dependencies
+
+```#include <sys/types.h>
+#include <mach/mach_init.h>
+#include <mach/message.h>
+#include <dirent.h>
+#include <math.h>
+#include <setjmp.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <unistd.h>
+```
+
 # Strong Goals
 - Compiler settings through defined(DistributionRhapsodyOS) to run under vanilla Mac OS X Server 1.2v3 
 
