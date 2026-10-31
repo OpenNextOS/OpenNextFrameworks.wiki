@@ -1,8 +1,8 @@
 Reimplementation (PPC): In Progress (2027-10-31)
 
-<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/1c770fb6-b052-45b5-a9d4-35e136dae724" />
+<img width="399" height="401" alt="image" src="https://github.com/user-attachments/assets/b2df42f4-ab74-4332-94e7-1c9ae9ddf988" />
 
-This screenshot is a test app WindowServerTester that runs a modified WindowServer that runs in RAM. This tool is being used to test future features (like transparent windows). 
+This screenshot is a test app WindowServerTester that runs a modified WindowServer that runs in RAM. This tool is being used to test future features (like transparent windows). These windows demonstrate transparent compositing of windows. 
 
 # Dependencies
 
