@@ -1,5 +1,3 @@
-# WindowServer
-
 Reimplementation (PPC): In Progress (2027-10-31)
 
 # Dependencies
