@@ -5,8 +5,8 @@ Most new features are gated by -DDistrubitonRhapsodiOS and -DDistrubitonOpenNext
 # New Features All
 Implemented in such a way that it creates no ABI issues
 - NSWindow live window resize, available under RhapsodyOS, OpenNext/RhapsodiOS. 
-- NSToolbar (/Sources2/NSToolbar.m)
-- NSDrawer (/Sources2/NSDrawer.m)
+- NSToolbar (/Classes2/NSToolbar.m)
+- NSDrawer (/Classes2/NSDrawer.m)
 - Document modal model 
 - NSView live resize
 - Application Menu (Bold First Menu)
