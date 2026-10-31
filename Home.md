@@ -9,10 +9,10 @@ When these products are built using `-DDistributionRhapsodyOS`, they produce ABI
 Many new features are added to these frameworks for Rhapsody OS / Mac OS X Server 1+ in such a way that do not break ABI. 
 
 # Build Targets
-Rhapsody OS Intel
-Mac OS X Server 1.2v3
-[RhapsodiOS](https://github.com/RhapsodiOS/RhapsodiOS)
-OpenNext
+- Rhapsody OS Intel
+- Mac OS X Server 1.2v3
+- [RhapsodiOS](https://github.com/RhapsodiOS/RhapsodiOS)
+- OpenNext (likely will be dropped in favor of RhapsodiOS
 
 # Products
 - /System/Library/Frameworks/Foundation.framework
