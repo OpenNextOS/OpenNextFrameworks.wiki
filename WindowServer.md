@@ -8,7 +8,7 @@ Reimplementation (PPC): In Progress (2027-10-31)
 ## Upgrades In Progress
 1. Transparent Window Compositing
 2. The ability to have windows move in tandem with other windows (i.e the new NSDrawers and attached Modals in AppKit.framework)
-3. Antialiased Text
+3. Antialiased Drawing & Text
 4. Transparent Text Drawing
 
 ## Future Goals
