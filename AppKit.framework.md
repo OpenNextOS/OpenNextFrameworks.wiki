@@ -16,7 +16,7 @@ Implemented in such a way that it creates no ABI issues
 # New Features OpenNext/RhapsodiOS (Coming Soon)
 - JPEG, ICNS decoding
 
-
+# New Features Gallery 
 
 Figure 1: NSToolbar and Transparent Font Rendering (done in AppKit not in WindowServer, should be moved to WindowServer)
 
