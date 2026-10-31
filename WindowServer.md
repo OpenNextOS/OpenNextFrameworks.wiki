@@ -10,3 +10,6 @@ Reimplementation (PPC): In Progress (2027-10-31)
 2. The ability to have windows move in tandem with other windows (i.e the new NSDrawers and attached Modals in AppKit.framework)
 3. Antialiased Text
 4. Transparent Text Drawing
+
+## Future Goals
+1. PDF Style Commands (for compatibility with Mac OS X 10+), PPC, Intel, ARM
