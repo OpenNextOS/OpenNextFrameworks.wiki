@@ -1,6 +1,5 @@
 
-<center><img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/9f74efff-bbff-40c9-8e0a-7b5cd1cf09d4" /></center>
-
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/9f74efff-bbff-40c9-8e0a-7b5cd1cf09d4" />
 
 
 # OpenNextFrameworks Project
