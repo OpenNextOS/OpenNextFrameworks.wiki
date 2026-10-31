@@ -17,7 +17,9 @@ Reimplementation (PPC): In Progress (2027-10-31)
 ```
 
 # Testing Mode
-You will see #if defined(_TEST_WindowServerTesting) throughout the source code to signify areas where we can launch a separate WindowServer process to test connections. #if defined(_TEST_WindowServerTesting) is also used in AppKit to ensure that we connect to the new WindowServer process. 
+You will see #if defined(WindowServerTesting) throughout the source code to signify areas where we can launch a separate WindowServer process to test connections. #if defined(WindowServerTesting) is also used in AppKit to ensure that we connect to the new WindowServerNew instead of WindowServer process. 
+
+In the testing mode, drawing is sent to a region of private memory, instead of accessing framebuffer and driver state, and will not display on screen. Testing functions are added to extract the produced image for verification. 
 
 # Strong Goals
 - Any ABI breaking feature is gated through defined(DistributionRhapsodyOS) to ensure it runs as expected under vanilla Mac OS X Server 1.2v3. New features should strongly not rely on that and should instead aim to ABI/API compliant.  
