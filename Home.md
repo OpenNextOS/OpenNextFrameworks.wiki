@@ -1,9 +1,9 @@
 Welcome to the RhapsodyFrameworks1999 wiki!
 
-This project intends to build a fully ABI compatible (PPC and Intel) version of several system frameworks for Rhapsody OS (last intel release) and Mac OS X Server 1.2v3 (PPC). This is intended to be used for the RhapsodiOS project. 
+This project intends to build a fully ABI compatible (PPC and Intel) version of several system frameworks and services for Rhapsody OS (last intel release) and Mac OS X Server 1.2v3 (PPC). This is intended to be used for the RhapsodiOS project. 
 
-For project is baed on NextCodeFoundation which is a cross compiler (macOS 27) to Rhapsody OS. NextCodeFoundation produces ProjectBuilder PB.proj files and Make files so they can be compiled on a Rhapsody OS / Mac OS X Server 1.2v3. 
+This project is built using NextCodeFoundation, a cross compiler (macOS 27) to Rhapsody OS. NextCodeFoundation produces ProjectBuilder PB.proj files and Make files so they can be compiled on a Rhapsody OS / Mac OS X Server 1.2v3. 
 
-This code introduces #TraitRhapsodyOS and #TraitOpenNext (alias #TraitRhapsodiOS) to gate builds for those systems. 
+When these products are built using -DDistributionRhapsodyOS, they produce ABI compatible libraries for Rhapsody OS and Mac OS X Server 1.2v3 (PPC). When built using -DistributionOpenNex or -DDistributionRhapsodiOS, they produce libraries intended for RhapsodiOS. 
 
-ABI breaking changes will be behind #IF #RhapsodiOS / #OpenNext.
+Many new features are added to these frameworks for Rhapsody OS / Mac OS X Server 1+ in such a way that do not break ABI. 
