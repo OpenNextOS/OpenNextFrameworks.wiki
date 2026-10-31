@@ -17,7 +17,7 @@ Reimplementation (PPC): In Progress (2027-10-31)
 ```
 
 # Strong Goals
-- Compiler settings through defined(DistributionRhapsodyOS) to run under vanilla Mac OS X Server 1.2v3 
+- Any ABI breaking feature is gated through defined(DistributionRhapsodyOS) to ensure it runs as expected under vanilla Mac OS X Server 1.2v3. New features should strongly not rely on that and should instead aim to ABI/API compliant.  
 
 ## Upgrades In Progress
 1. Transparent Window Compositing
