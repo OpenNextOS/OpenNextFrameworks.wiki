@@ -20,3 +20,8 @@ Implemented in such a way that it creates no ABI issues
 Figure 1: NSToolbar and Transparent Font Rendering (done in AppKit not in WindowServer, should be moved to WindowServer)
 
 <img width="386" height="284" alt="image" src="https://github.com/user-attachments/assets/5c46969a-316f-41e9-8627-cbf0965d27a8" />
+
+Figure 2: NSMacOSXInterfaceStyle (AppKit is being built to support NSWindow95, NSMacintosh (i.e MacOS9/Copland), NSNextStep). I am contemplating adding a Substyle so NSMacintosh and NSMacOSX get merged and have sub styles like (NSMacOSX, NSCopland == NSMacOS9, NSMacOS7, NSMacOSX10, NSMacOSFlat, NSMacOSLiquid), NextStep can have NSNextStep4Substyle, NSNextStep. 
+
+<img width="399" height="299" alt="image" src="https://github.com/user-attachments/assets/fb063cd6-d504-401f-b035-89bc73ef3799" />
+
