@@ -4,6 +4,12 @@ This project intends to build a fully ABI compatible (PPC and Intel) version of 
 
 This project is built using NextCodeFoundation, a cross compiler (macOS 27) to Rhapsody OS. NextCodeFoundation produces ProjectBuilder PB.proj files and Make files so they can be compiled on a Rhapsody OS / Mac OS X Server 1.2v3. 
 
-When these products are built using -DDistributionRhapsodyOS, they produce ABI compatible libraries for Rhapsody OS and Mac OS X Server 1.2v3 (PPC). When built using -DistributionOpenNex or -DDistributionRhapsodiOS, they produce libraries intended for RhapsodiOS. 
+When these products are built using `-DDistributionRhapsodyOS`, they produce ABI compatible libraries for Rhapsody OS and Mac OS X Server 1.2v3 (PPC). When built using `-DistributionOpenNex` or `-DDistributionRhapsodiOS`, they produce libraries intended for RhapsodiOS. 
 
 Many new features are added to these frameworks for Rhapsody OS / Mac OS X Server 1+ in such a way that do not break ABI. 
+
+# Build Targets
+Rhapsody OS Intel
+Mac OS X Server 1.2v3
+[RhapsodiOS](https://github.com/RhapsodiOS/RhapsodiOS)
+OpenNext
