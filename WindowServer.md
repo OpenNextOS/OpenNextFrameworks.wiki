@@ -33,4 +33,5 @@ In the testing mode, drawing is sent to a region of `private memory`, instead of
 4. Transparent Text Drawing
 
 ## Future Goals
-1. PDF Style Commands (for compatibility with Mac OS X 10+), PPC, Intel, ARM
+1. Compatibility with both Mac OS X 10.4 while maintaining Rhapsody OS, RhapsodiOS and OpenNext
+ a. PDF Style Commands (for compatibility with Mac OS X 10+), PPC, Intel, ARM
