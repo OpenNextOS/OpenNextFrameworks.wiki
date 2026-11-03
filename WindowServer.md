@@ -27,10 +27,13 @@ In the testing mode, drawing is sent to a region of `private memory`, instead of
 - Any ABI breaking feature is gated through defined(DistributionRhapsodyOS) to ensure it runs as expected under vanilla Mac OS X Server 1.2v3. New features should strongly not rely on that and should instead aim to ABI/API compliant.  
 
 ## Upgrades In Progress
-1. Transparent Window Compositing
-2. The ability to have windows move in tandem with other windows (i.e the new NSDrawers and attached Modals in AppKit.framework)
-3. Antialiased Drawing & Text
+1. Font Hinting (In Progress)
+3. Antialiased Drawing & Text (In Progress)
+3. The ability to have windows move in tandem with other windows (i.e the new NSDrawers and attached Modals in AppKit.framework)
 4. Transparent Text Drawing
+
+## Completed
+1. Transparent Window Compositing (DONE)
 
 ## Future Goals
 1. Compatibility with both Mac OS X 10.4 while maintaining Rhapsody OS, RhapsodiOS and OpenNext
