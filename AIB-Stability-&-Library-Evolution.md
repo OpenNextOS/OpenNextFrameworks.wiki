@@ -13,7 +13,7 @@ When new features are added to our Frameworks, they have to be done in such a wa
 On RhapsodyOS, ivars are never removed or reordered; however, new ivars are implemented using a global variable NSMapTable. When an object is deinited, it must clean up its entry in that map. 
 
 # OpenNext & RhapsodiOS Library Resilience
-When building for RhapsodiOS or OpenNext, all new variables are stored through a ivar that is added to each class and a private ivar with the form `void *_evolution_ProductName_className_`. This will always be set to an instantiated class of similar name that will contain the ivar. When the parent class is released, it will automatically destroy that object to prevent data leaks.  
+When building for RhapsodiOS or OpenNext, classes get an ivar whose type is a pointer `void *_evolution_ProductName_className_` to a private brother class which ultimately stores the variables. We may switch to using a structure in the future, but for now it will be a class.  The public class must be sure to release the brother class when it is released. 
 
 # In Source
 
