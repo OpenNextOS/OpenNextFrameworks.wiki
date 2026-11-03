@@ -1,8 +1,8 @@
-Reimplementation (PPC): In Progress (2027-10-31) 92% competed.
+Reimplementation (PPC): In Progress (2027-11-03)
 
-<img width="399" height="301" alt="image" src="https://github.com/user-attachments/assets/b2df42f4-ab74-4332-94e7-1c9ae9ddf988" />
+<img width="400" height="299" alt="image" src="https://github.com/user-attachments/assets/5955b973-2b4a-40a3-afb1-10cf8e3d4d20" />
 
-This screenshot is a test app WindowServerTester that runs a modified WindowServer that runs in RAM. This tool is being used to test future features (like transparent windows). The fake windows you see rendered in the window demonstrate transparent compositing of windows. The next step is to build a version of AppKit and our AppKitTester that send all drawing to WindowServerNew and have it appear in that embedded WindowServer view. 
+This screenshot demonstrates WindowServer(new) running with -DWindowServerTesting environment which allows us to use RAM to do all of our drawing so we can test new features. This runs WindowServer in a simulator. AppKit has been rebuilt with a -DWindowServerTesting so all of its draw commands go to the WindowServer(new). This example has an AppKit app running with the MacOSXInterfaceStyle, NSMacintoshInterfaceStyle is still supported and will remain supported. Windows95 and NextStep are also fully supported. I chose to test with MacOSXInterfaceStyle because it has a lot of transparency/translucency. 
 
 # Dependencies
 
@@ -38,3 +38,10 @@ In the testing mode, drawing is sent to a region of `private memory`, instead of
 ## Future Goals
 1. Compatibility with both Mac OS X 10.4 while maintaining Rhapsody OS, RhapsodiOS and OpenNext
     - PDF Style Commands (for compatibility with Mac OS X 10+), PPC, Intel, ARM
+
+
+History
+
+<img width="399" height="301" alt="image" src="https://github.com/user-attachments/assets/b2df42f4-ab74-4332-94e7-1c9ae9ddf988" />
+
+This screenshot is a test app WindowServerTester that runs a modified WindowServer that runs in RAM. This tool is being used to test future features (like transparent windows). The fake windows you see rendered in the window demonstrate transparent compositing of windows. The next step is to build a version of AppKit and our AppKitTester that send all drawing to WindowServerNew and have it appear in that embedded WindowServer view. 
