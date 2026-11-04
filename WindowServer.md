@@ -1,5 +1,7 @@
 Reimplementation (PPC): In Progress (2027-11-03)
 
+The source is now compiling for both Intel and PPC. PPC remains the test environment until I can get a better environment for Intel. 
+
 <img width="400" height="298.5" alt="image" src="https://github.com/user-attachments/assets/cc097a37-64dd-4f6c-a12d-5c0daec982df" />
 
 
