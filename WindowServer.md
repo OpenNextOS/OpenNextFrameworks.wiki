@@ -19,6 +19,9 @@ This screenshot demonstrates WindowServer(new) running with -DWindowServerTestin
 #include <unistd.h>
 ```
 
+# Incorporated, Imported, Embedded
+- FreeType (code incorporated into the project)
+
 # Testing Mode
 You will see `#if defined(WindowServerTesting)` throughout the source code to signify areas where we can launch a separate WindowServer process to test connections. `#if defined(WindowServerTesting)` is also used in AppKit to ensure that we connect to the new WindowServerNew instead of WindowServer process. 
 
