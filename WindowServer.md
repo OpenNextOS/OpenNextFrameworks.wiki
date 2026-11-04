@@ -28,6 +28,9 @@ In the testing mode, drawing is sent to a region of `private memory`, instead of
 
 ## Upgrades In Progress
 1. Font Hinting (In Progress)
+
+On Rhapsody/NeXTStep, fonts often have bitmaps for smaller sizes available because supplied fonts do not hint well at lower sizes. We are currently keeping those optimizations in place. 
+
 3. Antialiased Drawing & Text (In Progress)
 3. The ability to have windows move in tandem with other windows (i.e the new NSDrawers and attached Modals in AppKit.framework)
 4. Transparent Text Drawing
