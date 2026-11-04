@@ -25,7 +25,7 @@ You will see `#if defined(WindowServerTesting)` throughout the source code to si
 In the testing mode, drawing is sent to a region of `private memory`, instead of accessing `framebuffer` and `driver state`, and will not display on screen. Testing functions are added to extract the produced image for verification. 
 
 # Required Goal
-- Any ABI breaking feature is gated through defined(DistributionRhapsodyOS) to ensure it runs as expected under vanilla Mac OS X Server 1.2v3. New features should strongly not rely on that and should instead aim to ABI/API compliant.  
+- No ABI/Interface breaking changes. Any upgrades to the server need to make sure older apps can still send draw commands that work. 
 
 ## Upgrades In Progress
 1. Font Hinting (In Progress)
