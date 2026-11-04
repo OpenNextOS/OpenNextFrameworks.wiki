@@ -1,4 +1,4 @@
-Reimplementation (PPC): In Progress (2027-11-03)
+Reimplementation (PPC): In Progress (2026-11-04)
 
 The source is now compiling for both Intel and PPC. PPC remains the test environment until I can get a better environment for Intel. 
 
@@ -24,6 +24,11 @@ This screenshot demonstrates WindowServer(new) running with -DWindowServerTestin
 # Incorporated, Imported, Embedded
 - FreeType (code incorporated into the project)
 
+# Currently Working On
+- 2026-11-04 Preparing Drop-In-Replacement of the WindowServer. This is a huge step. In-pass, bug fixing. 
+- 2026-11-03 Testing All Drawing Commands
+- 2026-11-02 Incorporating Window Transparency
+
 # Testing Mode
 You will see `#if defined(WindowServerTesting)` throughout the source code to signify areas where we can launch a separate WindowServer process to test connections. `#if defined(WindowServerTesting)` is also used in AppKit to ensure that we connect to the new WindowServerNew instead of WindowServer process. 
 
@@ -47,6 +52,7 @@ On Rhapsody/NeXTStep, fonts often have bitmaps for smaller sizes available becau
 ## Future Goals
 1. Compatibility with both Mac OS X 10.4 while maintaining Rhapsody OS, RhapsodiOS and OpenNext
     - PDF Style Commands (for compatibility with Mac OS X 10+), PPC, Intel, ARM
+2. Updated DisplayPostscript emulation. 
 
 
 History
