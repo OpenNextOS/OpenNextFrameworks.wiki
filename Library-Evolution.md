@@ -6,6 +6,78 @@ Rhapsody OS and early versions of Mac OS X did not provide a comprehensive libra
 
 OpenNext / RhapsodiOS (distinct from Apple's historical Rhapsody OS) should establish ABI-resilience conventions from day one. The goal is to allow frameworks to evolve without rebuilding applications that depend on them.
 
+Rhapsody & Mac OS X builds of a framework should store their ivars in the exact position they are expected so layout is the same. When back-deploying a feature that requires an ivar, we will use a global variable NSMapTable. 
+
+While we are in the development phase for OpenNext and RhapsodiOS, ivars will be added to the class, but once we freeze it there will be one last indirect storage variable used to store new ivars. Again, back-deployed values will go into a NSMapTable. 
+
+## Backdeploying features with external private storage
+
+For RhapsodyOS and MacOSX compatibility builds, preserve each class’s verified historical instance layout. Do not add, remove, reorder, or resize existing ivars. Store additional per-instance state in a private structure or object associated with the owner through a global NSMapTable.
+
+### Naming
+
+Use a framework-qualified, class-specific name for each storage map:
+
+    _opnx_<Framework>_<Class>_extensionStorageMap
+
+For example:
+
+    static NSMapTable *_opnx_Foundation_NSString_extensionStorageMap;
+
+The variable has process lifetime but file-private visibility. Define it once in the class’s implementation file, never in an exported header.
+
+Name the corresponding private storage type:
+
+    _OPNX<Framework><Class>ExtensionStorage
+
+Keep its complete definition private to the implementation. Additional fields belong in this storage type, not in the historical class declaration.
+
+### Creation and ownership
+
+Initialize the map once, using synchronization supported by the target runtime. Configure it with nonretaining object-identity keys and retained private-storage values.
+
+During successful object initialization:
+
+1. Complete the required superclass initialization.
+2. Allocate and initialize the additional private state.
+3. Register that state under the final object’s address.
+4. Balance the creator’s ownership after the map retains the state.
+
+Handle failed initialization without leaving a map entry or leaking state. Class-cluster initializers that return another object must register state only for the actual resulting owner.
+
+The private state must not retain its owner. Otherwise, the map could keep the owner alive indirectly and prevent cleanup.
+
+### Access
+
+Use one implementation-private accessor to retrieve the state for an object. Methods implementing backdeployed features use that accessor rather than duplicating map lookups or depending on private field offsets.
+
+Synchronize map initialization, lookup, insertion, and removal. If state is used after releasing the map lock, preserve its lifetime appropriately. Map synchronization alone does not make the state’s mutable fields thread-safe.
+
+### Destruction
+
+During the owner’s dealloc, remove its map entry before calling superclass dealloc. Removing the entry releases the map’s ownership of the private state. The state’s destructor releases its owned objects and other resources.
+
+Do not destroy the global map when an individual object dies.
+
+Cleanup is mandatory: an abandoned entry leaks state and can associate stale state with a later object allocated at the same address. Account for every supported construction and teardown path, including decoding and copying. Copies must receive independent mutable state rather than sharing an owning pointer accidentally.
+
+### Adding and removing fields
+
+New feature fields may be added to the private storage type without changing the owner’s historical instance size or subclass offsets. Initialize new fields to documented defaults and update copying, decoding, and cleanup as necessary.
+
+Unused private fields may be removed when no supported implementation depends on them. Preserve public behavior and archive compatibility; never serialize storage addresses or assume the private storage layout is an archive format.
+
+### ABI-compatible backdeployment
+
+This strategy lets an updated framework implement newer features while preserving the instance layouts expected by existing applications and subclasses.
+
+It does not permit changing existing superclass relationships, selector signatures, calling conventions, exported symbols, or ownership contracts. New methods must be additive and must not alter existing methods incompatibly.
+
+Backdeployment here means supplying features in our updated framework on an older operating system. It does not make those features available in the original, unmodified system framework. Applications that also support the original framework must check feature availability before calling new APIs.
+
+For newly designed OpenNext / RhapsodiOS classes, a fixed, uniquely named pointer to opaque private storage remains the preferred day-one design. Use the external NSMapTable strategy where adding that pointer would break an established ABI.
+
+
 ## Core strategy: indirect instance-variable storage
 
 For classes built with `DistributionRhapsodiOS` (alias `DistributionOpenNext`), store implementation-specific instance variables in a separate, privately defined object, rather than exposing them as part of the public class layout.
