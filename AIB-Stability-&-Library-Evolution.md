@@ -10,7 +10,7 @@ This project defines several of these
 
 These frameworks also expect `__MACH__` and `__WIN32__` and `__MACOS8__` to be defined for those platforms as there was at one point a version of the Rhapsody frameworks that worked on MacOS8/9. These are retained.
  
-DDistributionRhapsodyOS, DDistributionRhapsodiOS, DDistributionOpenNext and DDistributionMacOSX are all __Mach__. 
+`DistributionRhapsodyOS`, `DistributionRhapsodiOS`, `DistributionOpenNext` and `DistributionMacOSX` are all `__MACH__`. 
 
 When new features are added to our Frameworks, they have to be done in such a way that are ABI compatible. New classes and methods are not considered ABI breaking changes to a framework, but changing ivar (adding, removing or reordering) are ABI breaking. 
 
