@@ -4,10 +4,13 @@ The source is now compiling for both Intel and PPC. PPC remains the test environ
 
 <img width="497" height="372.5" alt="image" src="https://github.com/user-attachments/assets/4c209ac2-658e-47b0-8608-11f1ae553bf0" />
 
-This screenshot demonstrates the New WindowServer and AppKit.framework that is a drop-in replacement on RhapsdoyOS with some new features 1. Widows can be transparent
-2. AppKit supports themes, you can see both the MacintoshInterface style which can have a secondary theme MacOSXInterfaceStyle
-3. Windows can be attached in a child-parent relationship so NSDrawer and sheets now work. 
-4. Drawing is currently being optimized for transparency. 
+This screenshot demonstrates the New WindowServer and AppKit.framework that is a drop-in replacement on RhapsdoyOS with some new features
+
+1. Windows can be transparent
+2. Windows can have titles. 
+3. AppKit supports themes, you can see both the MacintoshInterface style which can have a secondary theme MacOSXInterfaceStyle
+4. Windows can be attached in a child-parent relationship so NSDrawer and sheets now work. 
+5. Drawing is currently being optimized for transparency. 
 
 The default MacintoshInterfaceStyle with no additional specifier is the Platinum/Copland theme. See AppKit for more information of features that are being added.  
 
