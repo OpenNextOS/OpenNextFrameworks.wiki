@@ -2,10 +2,16 @@ Reimplementation (PPC): In Progress (2026-11-04)
 
 The source is now compiling for both Intel and PPC. PPC remains the test environment until I can get a better environment for Intel. 
 
-<img width="400" height="292" alt="image" src="https://github.com/user-attachments/assets/c1c13f67-b330-4b25-8d8f-7b6717acaeb6" />
+<img width="497" height="372.5" alt="image" src="https://github.com/user-attachments/assets/4c209ac2-658e-47b0-8608-11f1ae553bf0" />
+
+This screenshot demonstrates the New WindowServer and AppKit.framework that is a drop-in replacement on RhapsdoyOS with some new features 1. Widows can be transparent
+2. AppKit supports themes, you can see both the MacintoshInterface style which can have a secondary theme MacOSXInterfaceStyle
+3. Windows can be attached in a child-parent relationship so NSDrawer and sheets now work. 
+4. Drawing is currently being optimized for transparency. 
+
+The default MacintoshInterfaceStyle with no additional specifier is the Platinum/Copland theme. See AppKit for more information of features that are being added.  
 
 
-This screenshot demonstrates WindowServer(new) running with -DWindowServerTesting environment which allows us to use RAM to do all of our drawing so we can test new features. This runs WindowServer in a simulator. AppKit has been rebuilt with a -DWindowServerTesting so all of its draw commands go to the WindowServer(new). This example has an AppKit app running with the MacOSXInterfaceStyle, NSMacintoshInterfaceStyle is still supported and will remain supported. Windows95 and NextStep are also fully supported. I chose to test with MacOSXInterfaceStyle because it has a lot of transparency/translucency. Anti-aliased fonts are now drawing, we now have transparent text.   
 
 # Dependencies
 
@@ -64,4 +70,10 @@ This screenshot is a test app WindowServerTester that runs a modified WindowServ
 <img width="400" height="299" alt="image" src="https://github.com/user-attachments/assets/5955b973-2b4a-40a3-afb1-10cf8e3d4d20" />
 
 <img width="400" height="298.5" alt="image" src="https://github.com/user-attachments/assets/cc097a37-64dd-4f6c-a12d-5c0daec982df" />
+
+<img width="400" height="292" alt="image" src="https://github.com/user-attachments/assets/c1c13f67-b330-4b25-8d8f-7b6717acaeb6" />
+
+
+This screenshot demonstrates WindowServer(new) running with -DWindowServerTesting environment which allows us to use RAM to do all of our drawing so we can test new features. This runs WindowServer in a simulator. AppKit has been rebuilt with a -DWindowServerTesting so all of its draw commands go to the WindowServer(new). This example has an AppKit app running with the MacOSXInterfaceStyle, NSMacintoshInterfaceStyle is still supported and will remain supported. Windows95 and NextStep are also fully supported. I chose to test with MacOSXInterfaceStyle because it has a lot of transparency/translucency. Anti-aliased fonts are now drawing, we now have transparent text.   
+
 
