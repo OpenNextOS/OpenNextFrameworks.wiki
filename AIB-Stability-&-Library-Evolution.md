@@ -8,7 +8,7 @@ This project defines several of these
 - `-DDistributionOpenNext` (eqiv to DDistributionRhapsodiOS)
 - `-DDistributionMacOSX` (not Mac OS X Server 1, but rather the Mac OS X 10 and macOS era)
 
-These frameworks also expect __Mach__ and __Win32__ and __MacOS8__ to be defined for those platforms as there was at one point a version of the Rhapsody frameworks that worked on MacOS8/9. These are retained.
+These frameworks also expect `__MACH__` and `__WIN32__` and `__MACOS8__` to be defined for those platforms as there was at one point a version of the Rhapsody frameworks that worked on MacOS8/9. These are retained.
  
 DDistributionRhapsodyOS, DDistributionRhapsodiOS, DDistributionOpenNext and DDistributionMacOSX are all __Mach__. 
 
