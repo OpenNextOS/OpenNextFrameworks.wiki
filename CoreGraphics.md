@@ -1,0 +1,1 @@
+CoreGraphics is being rewritten to work on Rhapsody OS with the feature set of about Mac OS X 10.4. This is being done to support a more robust WindowServer. This requires that we have CoreFoundation types available. 
