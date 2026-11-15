@@ -3,9 +3,14 @@ This project aims to produce ABI compliant Frameworks and Services that can func
 This is done through `#if defined(…)` statements throughout the source code. 
 
 This project defines several of these
-- `-DDistributionRhapsodyOS`
+- `-DDistributionRhapsodyOS` 
 - `-DDistributionRhapsodiOS`
 - `-DDistributionOpenNext` (eqiv to DDistributionRhapsodiOS)
+- `-DDistributionMacOSX` (not Mac OS X Server 1, but rather the Mac OS X 10 and macOS era)
+
+These frameworks also expect __Mach__ and __Win32__ and __MacOS8__ to be defined for those platforms as there was at one point a version of the Rhapsody frameworks that worked on MacOS8/9. These are retained.
+ 
+DDistributionRhapsodyOS, DDistributionRhapsodiOS, DDistributionOpenNext and DDistributionMacOSX are all __Mach__. 
 
 When new features are added to our Frameworks, they have to be done in such a way that are ABI compatible. New classes and methods are not considered ABI breaking changes to a framework, but changing ivar (adding, removing or reordering) are ABI breaking. 
 
